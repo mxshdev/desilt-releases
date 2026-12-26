@@ -1,6 +1,6 @@
 # Desilt
 
-Чистит компьютер так, что не страшно нажать кнопку: показывает, что удалит и почему это безопасно, удаляет ровно это, а лишнее даёт вернуть.
+Чистит компьютер так, что не страшно нажать кнопку: показывает, что удалит и почему это безопасно, удаляет ровно это и заранее говорит, что потом можно вернуть, а что нет.
 
 [In English](#in-english) · [Скачать](https://github.com/mxshdev/desilt-releases/releases/latest)
 
@@ -22,13 +22,13 @@
 
 ## Что уходит с компьютера
 
-Ничего о вас. Desilt спрашивает на этой странице, есть ли новая версия; это выключается в настройках.
+Ничего о вас. Сам Desilt спрашивает только, есть ли здесь новая версия; это выключается в настройках. Проверка скорости и списки сайтов обращаются к сети, когда вы нажали их кнопку.
 
 ---
 
 ## In English
 
-Cleans a computer without making you afraid of the button: shows what it will delete and why that is safe, deletes exactly that, and lets you take back what would not come back by itself.
+Cleans a computer without making you afraid of the button: shows what it will delete and why that is safe, deletes exactly that, and says beforehand what can be put back and what cannot.
 
 [Download](https://github.com/mxshdev/desilt-releases/releases/latest)
 
@@ -50,7 +50,7 @@ Unpack `desilt-…-linux-x86_64.tar.gz` and start `bin/desilt-window` or `bin/de
 
 ### What leaves the computer
 
-Nothing about you. Desilt asks this page whether there is a newer version; that can be switched off in its settings.
+Nothing about you. By itself Desilt only asks whether there is a newer version here; that can be switched off in its settings. The speed test and the lists of sites use the network when you press their button.
 
 ---
 
