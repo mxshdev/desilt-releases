@@ -18,7 +18,7 @@
 
 ## Linux
 
-Распакуйте `desilt-…-linux-x86_64.tar.gz` и запустите `bin/desilt-window` или `bin/desilt`. Проверено на Debian 13; на системах с более старой glibc не запустится. Обновлять нужно вручную.
+Распакуйте `desilt-…-linux-x86_64.tar.gz` и запустите `bin/desilt-window` или `bin/desilt`. Нужна glibc 2.39 или новее: Debian 13, Ubuntu 24.04. Проверено на Debian 13. Обновлять нужно вручную.
 
 ## Что уходит с компьютера
 
@@ -46,7 +46,7 @@ From then on Desilt updates itself by a button in its window. After an update ma
 
 ### Linux
 
-Unpack `desilt-…-linux-x86_64.tar.gz` and start `bin/desilt-window` or `bin/desilt`. Tried on Debian 13; it does not start where glibc is older. Updates are by hand.
+Unpack `desilt-…-linux-x86_64.tar.gz` and start `bin/desilt-window` or `bin/desilt`. It needs glibc 2.39 or newer: Debian 13, Ubuntu 24.04. Tried on Debian 13. Updates are by hand.
 
 ### What leaves the computer
 
