@@ -1,5 +1,9 @@
 # Desilt
 
+> **Desilt теперь Detilt.** Новые версии для Mac, Windows и Linux: [detilt-releases](https://github.com/mxshdev/detilt-releases). Установленный на Mac Desilt обновится сам, по кнопке в окне; ключи, настройки и всё, что можно вернуть, останутся на месте.
+>
+> **Desilt is Detilt now.** New versions for a Mac, Windows and Linux: [detilt-releases](https://github.com/mxshdev/detilt-releases). Desilt on a Mac updates itself with the button in its window; keys, settings and everything that can be put back stay.
+
 Чистит компьютер так, что не страшно нажать кнопку: показывает, что удалит и почему это безопасно, удаляет ровно это и заранее говорит, что потом можно вернуть, а что нет.
 
 [In English](#in-english) · [Скачать](https://github.com/mxshdev/desilt-releases/releases/latest)
